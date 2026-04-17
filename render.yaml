@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: parcial-electiva2
+    runtime: docker
+    plan: free
+    autoDeploy: false
+    healthCheckPath: /health
